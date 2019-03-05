@@ -49,5 +49,10 @@ add column values in Share.php.
 **CREATE ROUTES AND CONTROLLER**
 
 * `php artisan route:list` //To check the list of routes in our application
+* `php artisan make:controller ShareController --resource` //creates a controller
+* add `Route::resource('shares', 'ShareController');` in `web.php` to register all our routes in the application.
+* create one file inside the views folder called `layout.blade.php` and use in other views.
+* create a folder `shares` in the views folder and add views to create, edit and view shares: `create.blade.php`, `edit.blade.php`, `index.blade.php`
 
+ 
 
