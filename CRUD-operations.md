@@ -10,13 +10,13 @@
 ### EDITING A SHARE
 ![](https://github.com/snehadidigam/laravelProjects/blob/master/CRUD%20OPERATIONS/screenshots/editshares.PNG)
 
-**STEPS**:
+## **STEPS**:
 * **INSTALL LARAVEL AND CREATE PROJECT**
 `composer create-project --prefer-dist laravel/laravel myfirstapp` //creates project
 `cd myfirstapp` //go to the project folder
 `php artisan serve` //Laravel development server started: <http://127.0.0.1:8000>
 
-* **CONFIGURE MYSQL DATABASE**
+**CONFIGURE MYSQL DATABASE**
 Create a new schema in MySql WorkBench,
 Connection Name: LocalDatabase
 Connection Method: Standard (TCP/IP)
@@ -33,7 +33,7 @@ DB_DATABASE=localdb
 DB_USERNAME=root
 DB_PASSWORD=
 
-* **CREATE A MIGRATION AND MODEL**
+**CREATE A MIGRATION AND MODEL**
 `php artisan make:model Share -m` // This will create a model Share.php in app folder and a create_shares_table.php in database\migrations folder
 
 add column values in Share.php. 
@@ -42,7 +42,7 @@ add column values in Share.php.
 `php artisan migrate:status` //list of migrations with status migrated:Y/N
 
 
-* **CREATE ROUTES AND CONTROLLER**
+**CREATE ROUTES AND CONTROLLER**
 
 `php artisan route:list` //To check the list of routes in our application
 
