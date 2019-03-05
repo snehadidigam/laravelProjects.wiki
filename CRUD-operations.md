@@ -11,7 +11,7 @@
 ![](https://github.com/snehadidigam/laravelProjects/blob/master/CRUD%20OPERATIONS/screenshots/editshares.PNG)
 
 ## **STEPS**:
-* **INSTALL LARAVEL AND CREATE PROJECT**
+**INSTALL LARAVEL AND CREATE PROJECT**
 `composer create-project --prefer-dist laravel/laravel myfirstapp` //creates project
 `cd myfirstapp` //go to the project folder
 `php artisan serve` //Laravel development server started: <http://127.0.0.1:8000>
